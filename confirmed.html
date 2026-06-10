@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're Booked — Venture Sports USA</title>
+<meta name="robots" content="noindex">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2378774362569936');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2378774362569936&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1F66FF;--blue-deep:#0D5BFF;--navy:#071326;--navy-2:#0B1020;
+  --gold:#FFD200;--white:#FFFFFF;--black:#000000;--muted:#8b97ad;
+  --font-head:'Anton','Oswald',sans-serif;--font-body:'Oswald','Rajdhani',sans-serif;--max:1000px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:var(--font-body);line-height:1.5}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--font-head);text-transform:uppercase;line-height:.92;letter-spacing:.5px;font-weight:400}
+.hl{color:var(--blue)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(7,19,38,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(31,102,255,.25)}
+.bar{display:flex;align-items:center;justify-content:center;padding:14px 22px}
+.logo{font-family:var(--font-head);font-size:1.5rem;letter-spacing:1px;text-transform:uppercase;color:#fff;text-decoration:none}
+.logo b{color:var(--blue)}
+
+.hero{position:relative;text-align:center;padding:70px 0 56px;overflow:hidden;
+  background:radial-gradient(700px 360px at 50% -10%,rgba(31,102,255,.30),transparent 62%),
+  linear-gradient(180deg,var(--navy-2),var(--navy))}
+.check{width:84px;height:84px;border-radius:50%;background:var(--gold);color:var(--black);
+  display:flex;align-items:center;justify-content:center;font-size:2.8rem;font-weight:700;margin:0 auto 24px;
+  box-shadow:0 0 0 8px rgba(255,210,0,.15),0 14px 30px rgba(0,0,0,.4)}
+.hero h1{font-size:clamp(2.6rem,9vw,4.6rem)}
+.hero p{margin-top:16px;color:#c4ccda;font-size:1.15rem;max-width:620px;margin-left:auto;margin-right:auto}
+
+section{padding:56px 0}
+.section-head{font-size:clamp(1.9rem,5.5vw,3rem);margin-bottom:8px}
+.lead{color:#c4ccda;font-size:1.08rem;max-width:680px}
+
+.prep{background:var(--navy-2);border-radius:12px;margin-top:28px;overflow:hidden}
+.prep-step{display:flex;gap:20px;align-items:flex-start;padding:24px 26px;border-bottom:1px solid rgba(255,255,255,.07)}
+.prep-step:last-child{border-bottom:none}
+.prep-step .n{font-family:var(--font-head);font-size:2.4rem;color:var(--blue);line-height:.8;min-width:46px}
+.prep-step h3{font-size:1.2rem;color:#fff;margin-bottom:6px}
+.prep-step p{color:#aeb8c8}
+.prep-step.key{border-left:3px solid var(--gold)}
+.tag{display:inline-block;background:var(--gold);color:var(--black);font-weight:700;font-size:.68rem;
+  text-transform:uppercase;letter-spacing:1px;padding:3px 8px;border-radius:3px;margin-left:8px;vertical-align:middle}
+
+.expect{background:linear-gradient(180deg,rgba(31,102,255,.10),transparent),var(--navy-2);
+  border-top:1px solid rgba(31,102,255,.3);border-bottom:1px solid rgba(31,102,255,.3)}
+.expect p{font-size:1.25rem;font-weight:600;max-width:760px}
+
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 16px;text-align:center;margin-top:8px}
+.stat .big{font-family:var(--font-head);font-size:clamp(2rem,6.5vw,3rem);color:var(--blue);line-height:.9}
+.stat .lab{font-weight:600;text-transform:uppercase;letter-spacing:1px;font-size:.8rem;color:#c4ccda;margin-top:8px}
+
+.help{text-align:center}
+.help a{color:var(--blue);text-decoration:none;font-weight:700}
+
+footer{background:var(--navy-2);padding:40px 0;border-top:1px solid rgba(255,255,255,.08);text-align:center}
+.disclaimer{color:#6b7689;font-size:.78rem;line-height:1.6;max-width:880px;margin:18px auto 0}
+.foot-contact{color:#c4ccda;font-weight:600}
+.foot-contact a{color:var(--blue);text-decoration:none}
+
+@media(min-width:900px){.stats{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header><div class="bar"><a href="/" class="logo">VENTURE<b>SPORTS</b>USA</a></div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="check">✓</div>
+    <h1>You're <span class="hl">Booked.</span></h1>
+    <p>Your free evaluation is confirmed. Check your email for the calendar invite and the call link — and read the short prep below before we talk.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="section-head">Before Your Call</h2>
+    <p class="lead">Five quick things. Have these ready and we'll make every minute count.</p>
+    <div class="prep">
+      <div class="prep-step key"><div class="n">1</div><div><h3>Have Your Match Footage Ready <span class="tag">Most Important</span></h3><p>A recent highlight clip or full-match video link (YouTube, Drive, or Veo). This is what lets us assess your level.</p></div></div>
+      <div class="prep-step"><div class="n">2</div><div><h3>Know Your Basics</h3><p>Current club or team, position, height and weight, date of birth, and graduation year.</p></div></div>
+      <div class="prep-step"><div class="n">3</div><div><h3>Have Your Academics Handy</h3><p>Current school, grades or GPA equivalent, and your English level.</p></div></div>
+      <div class="prep-step"><div class="n">4</div><div><h3>Bring A Parent If You're Under 18</h3><p>Logistics and decisions involve the family, so have a parent on the call if you can.</p></div></div>
+      <div class="prep-step"><div class="n">5</div><div><h3>Come With Your Goal</h3><p>The kind of school and level of play you're hoping for. It helps us map the right path.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="expect">
+  <div class="wrap">
+    <h2 class="section-head">What To Expect</h2>
+    <p>A straight, honest assessment of where you stand and exactly which schools are realistic — plus a clear plan for what comes next. No pressure.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="big">5,200+</div><div class="lab">College Coaches</div></div>
+      <div class="stat"><div class="big">500+</div><div class="lab">U.S. Universities</div></div>
+      <div class="stat"><div class="big">6 Yrs</div><div class="lab">Placing International Players</div></div>
+      <div class="stat"><div class="big">Official</div><div class="lab">Partner — Donosti Cup</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="help">
+  <div class="wrap">
+    <p style="color:#c4ccda;font-size:1.1rem">Need to reschedule or have a question before your call?</p>
+    <p style="margin-top:8px"><a href="mailto:Ajayyosi@venturesportsusa.com">Ajayyosi@venturesportsusa.com</a> &nbsp;·&nbsp; <a href="tel:+15085891407" style="color:var(--blue);text-decoration:none;font-weight:700">+1 508-589-1407</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="/" class="logo">VENTURE<b>SPORTS</b>USA</a>
+    <p class="disclaimer">Venture Sports USA is a paid recruitment and placement service. The free evaluation carries no cost or obligation; enrollment in our placement program requires a paid agreement. Scholarships may be full or partial and are awarded solely by universities at their discretion — placement and scholarship outcomes are not guaranteed and vary based on each athlete's playing level, academic record, and eligibility. Statistics and named placements reflect past results and are not a promise of future outcomes.</p>
+  </div>
+</footer>
+
+<script>
+  fbq('track', 'Schedule');
+</script>
+</body>
+</html>
